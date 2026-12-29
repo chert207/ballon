@@ -1,0 +1,42 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ballon.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ballon.app'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('../keystore/ballon-release.jks')
+            storePassword 'ballon2026'
+            keyAlias 'ballon'
+            keyPassword 'ballon2026'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.release
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// Веб-часть лежит в ../web (общая для браузера и Android) и перед сборкой
+// копируется в src/main/assets скриптом scripts/sync-web.ps1.
