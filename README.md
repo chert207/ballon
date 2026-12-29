@@ -2,6 +2,8 @@
 
 Офлайн-приложение для рисования в стиле граффити для Android 10+. Тёмный «бетонный» интерфейс с кислотно-жёлтыми, розовыми и бирюзовыми акцентами, крупными читаемыми подписями на русском и шрифтом-граффити в заголовке.
 
+**Репозиторий:** [github.com/chert207/ballon](https://github.com/chert207/ballon) · **APK из релиза:** [Ballon-1.0.apk](https://github.com/chert207/ballon/releases/latest/download/Ballon-1.0.apk)
+
 | Главный экран | Рисунок и надпись |
 | --- | --- |
 | ![Главный экран](docs/screen-main.png) | ![Пример рисунка](docs/screen-drawing.png) |
